@@ -18,3 +18,5 @@ docker run --rm ml-prediction-app pytest -v
 ## CI Verification
 This change verifies automatic GitHub Actions execution on Pull Requests.
 
+
+CI/CD pipeline configured with Gitea and Jenkins.
