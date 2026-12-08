@@ -14,3 +14,7 @@ GET http://localhost:8000/predict/11
 ## Tests
 
 docker run --rm ml-prediction-app pytest -v
+
+## CI Verification
+This change verifies automatic GitHub Actions execution on Pull Requests.
+
